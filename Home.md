@@ -1,5 +1,7 @@
 macmounter is basically a mounting workflow engine. It doesn't really do any mounting per se, but relies on command line commands you specify to do the mounting.
 
+The main goal is to **automatically mount** remote folders and **keep them mounted**.
+
 For instance, for a samba (smbfs) mount, we would need to specify a config file with something like this:
 ```
 [example]
