@@ -1,5 +1,5 @@
 These examples build upon each other<br>
-[[test if mount is active]]<br>
+[[basic example]]<br>
 [[ping a server]]<br>
 [[wakeup server before mounting]]<br>
 [[send email on successful mount]]<br>
