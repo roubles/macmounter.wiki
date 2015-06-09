@@ -1,11 +1,21 @@
 macmounter is basically a mounting workflow engine. It doesn't really do any mounting per se, but relies on command line commands you specify to do the mounting.
 
-For instance, for a samba (smbfs) mount, we would need to specify a config file with something like this:<br>
-`PRE_MOUNT_CMD=/bin/mkdir -p /Volumes/example`<br>
-`MOUNT_CMD=/sbin/mount -t smbfs //roubles@example.com/remotefolder /Volumes/example`
+For instance, for a samba (smbfs) mount, we would need to specify a config file with something like this:
+```
+[example]
+PRE_MOUNT_CMD=/bin/mkdir -p /Volumes/example
+MOUNT_CMD=/sbin/mount -t smbfs //roubles@example.com/remotefolder /Volumes/example
+```
 
 The important thing to realize is that macmounter, just orchestrates the PRE_MOUNT_CMD and MOUNT_CMD and does not know anything about samba.
 
-All config files are stored in the ~/.macmounter folder
+All config files are stored in the ~/.macmounter folder. They are in the standard python config file format and contain sections, keys and values. Each config file can have one or multiple sections. It is recommended to have one config file per server.
 
+macmounter launches one thread per config file. This thread will constantly monitor the config file. If any changes are made to the config file they will be picked up instantly without chaning macmounter.
+
+macmounter will constantly monitor the ~/.macmounter folder for new config files, changed config files and deleted config files. There should be no need to ever restart macmounter. Though, macmounter does support the HUP signal, and will internally restart on receiving a SIGHUP.
+
+macmounter supports a very complex workflow and set of keys. They are documented in the following links.
 [[Workflow]]
+[[Keys]]
+[[Sample configs]]
