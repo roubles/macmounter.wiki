@@ -13,4 +13,4 @@ PRE_MOUNT_CMD=/bin/mkdir -p /Volumes/example
 MOUNT_CMD=/sbin/mount -t smbfs //roubles:whatmeworry@example.com/remotefolder /Volumes/example
 ```
 
-Note that 'whatmeworry' is the password in cleartext. This is not recommended. Please read [password management].
+Note that 'whatmeworry' is the password in cleartext. This is not recommended. Please read [[password management]].
