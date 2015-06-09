@@ -1,7 +1,7 @@
-These examples build upon each other
-[[ping a mount server]]
-[[test if mount is active]]
-[[wakeup server before mounting]]
-[[send email on successful mount]]
-[[send email on mount failure]]
-[[send email when mount is lost]]
+These examples build upon each other<br>
+[[ping a mount server]]<br>
+[[test if mount is active]]<br>
+[[wakeup server before mounting]]<br>
+[[send email on successful mount]]<br>
+[[send email on mount failure]]<br>
+[[send email when mount is lost]]<br>
