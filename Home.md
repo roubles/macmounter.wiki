@@ -4,7 +4,7 @@ The main goal is to **automatically mount** remote folders and **keep them mount
 
 For instance, for a samba (smbfs) mount, we would need to specify a config file with something like this:
 ```
-[example]
+[example.com]
 PRE_MOUNT_CMD=/bin/mkdir -p /Volumes/example
 MOUNT_CMD=/sbin/mount -t smbfs //roubles@example.com/remotefolder /Volumes/example
 ```
