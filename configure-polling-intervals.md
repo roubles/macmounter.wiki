@@ -6,6 +6,7 @@ However you can configure repoll based on the state of the mount. For instance, 
 
 If not specified, the default for RECHECK_INTERVAL_SECONDS is 300 seconds. The default for RECHECK_INTERVAL_SECONDS_PING_FAILURE, RECHECK_INTERVAL_SECONDS_MOUNT_SUCCESS, RECHECK_INTERVAL_SECONDS_MOUNT_FAILURE is whatever is set for RECHECK_INTERVAL_SECONDS.
 
+```
 [example.com]
 MOUNT_TEST_CMD=cd /Volumes/example && /sbin/mount | grep -q example
 WAKE_CMD=/usr/local/bin/wakeonlan
