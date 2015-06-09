@@ -15,7 +15,7 @@ macmounter launches one thread per config file. This thread will constantly moni
 
 macmounter will constantly monitor the ~/.macmounter folder for new config files, changed config files and deleted config files. There should be no need to ever restart macmounter. Though, macmounter does support the HUP signal, and will internally restart on receiving a SIGHUP.
 
-macmounter supports a very complex workflow and set of keys. They are documented in the following links.
-[[Workflow]]
-[[Keys]]
-[[Sample configs]]
+macmounter supports a very complex workflow and set of keys. They are documented in the following links. <br>
+[[Workflow]] <br>
+[[Keys]] <br>
+[[Sample configs]] <br>
