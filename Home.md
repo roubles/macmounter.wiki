@@ -19,5 +19,6 @@ macmounter will constantly monitor the ~/.macmounter folder for new config files
 
 macmounter supports a well defined mounting workflow and supported by a set of keys. They are documented in the following links. It is the users responsibility to come with the actual command line commands they want to insert. <br>
 [[Workflow]] <br>
-[[Keys]] <br>
+
+All the Keys are covered in the sample configs.
 [[Sample configs]] <br>
