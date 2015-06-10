@@ -1,7 +1,7 @@
 # Basic Configurations
 [[basic example]]<br>
 [[wakeup server before mounting]]<br>
-[[unmount before mount]]
+[[unmount before mount]]<br>
 [[status notification commands]]<br>
 [[configure polling intervals]]<br>
 [[password management]]<br>
