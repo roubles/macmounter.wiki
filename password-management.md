@@ -13,7 +13,7 @@ You should rather encapsulate the mount command in a shell script:
 MOUNT_CMD=/Users/roubles/Scripts/mount_samba.sh
 ```
 
-And, you shell script, can use getpwd.sh and setpwd.sh to use the keychain. You will need to run the script once, manually, to actually set the password in the keychain.
+And, your shell script, can use getpwd.sh and setpwd.sh to use the keychain. You will need to run the script once, manually, to actually set the password in the keychain.
 ```
 #!/usr/bin/env bash
 
