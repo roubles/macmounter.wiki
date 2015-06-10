@@ -1,4 +1,4 @@
-It is not recommended that you store passwords for remote servers in your config files. For ssh mounts, you can use passwordless logins. For protocols that do not support passwordless logins, you can use mac's keychain. macmounter contains some simple shell scripts (getpwd.sh and setpwd.sh) to aid using mac's keychain.
+It is not recommended that you store passwords for remote servers in your config files. For ssh mounts, you can use passwordless logins. For protocols that do not support passwordless logins, you can use OSX's keychain. macmounter contains some simple shell scripts (getpwd.sh and setpwd.sh) to aid using OSX's keychain.
 
 These shell scripts are in the source code in the sh/ folder.
 
