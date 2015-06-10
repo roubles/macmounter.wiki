@@ -12,7 +12,7 @@ MOUNT_LOST_CMD is called everytime a mount goes from mounted to unmounted.
 
 ```
 [example.com]
-MOUNT_TEST_CMD=cd /Volumes/example && /sbin/mount | grep -q example
+MOUNT_TEST_CMD=ls -l /Volumes/example && /sbin/mount | grep -q example
 WAKE_CMD=/usr/local/bin/wakeonlan
 WAKE_ATTEMPTS=5
 PING_CMD=/sbin/ping -q -c3 -o example.com
