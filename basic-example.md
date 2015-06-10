@@ -12,7 +12,7 @@ Finally, we specify the command that actually does the mount.
 
 ```
 [example.com]
-MOUNT_TEST_CMD=ls -l /Volumes/example && /sbin/mount | grep -q example
+MOUNT_TEST_CMD=/sbin/mount | grep -q example
 PING_CMD=/sbin/ping -q -c3 -o example.com
 PRE_MOUNT_CMD=/bin/mkdir -p /Volumes/example
 MOUNT_CMD=/sbin/mount -t smbfs //roubles@example.com/remotefolder /Volumes/example
