@@ -6,7 +6,7 @@ One common example is having a NAS server that goes to sleep with inactivity. An
 
 ```
 [example.com]
-MOUNT_TEST_CMD=cd /Volumes/example && /sbin/mount | grep -q example
+MOUNT_TEST_CMD=ls -l /Volumes/example && /sbin/mount | grep -q example
 WAKE_CMD=/usr/local/bin/wakeonlan
 WAKE_ATTEMPTS=5
 PING_CMD=/sbin/ping -q -c3 -o example.com
