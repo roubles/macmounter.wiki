@@ -8,11 +8,11 @@ If not specified, the default for RECHECK_INTERVAL_SECONDS is 300 seconds. The d
 
 ```
 [example.com]
-MOUNT_TEST_CMD=cd /Volumes/example && /sbin/mount | grep -q example
+MOUNT_TEST_CMD=ls -l /Volumes/example && /sbin/mount | grep -q example
 WAKE_CMD=/usr/local/bin/wakeonlan
 WAKE_ATTEMPTS=5
 PING_CMD=/sbin/ping -q -c3 -o example.com
-PRE_MOUNT_CMD=/bin/mkdir -p /Volumes/example
+PRE_MOUNT_CMD=/sbin/umount -f /Volumes/example && /bin/mkdir -p /Volumes/example
 MOUNT_CMD=/sbin/mount -t smbfs //roubles@example.com/remotefolder /Volumes/example
 MOUNT_SUCCESS_CMD=/bin/echo "" | /usr/bin/mail -s "mounted example.com!" roubles@github.com
 MOUNT_FAILURE_CMD=/bin/echo "${REASON}" | /usr/bin/mail -s "unable to mount example.com!" roubles@github.com
