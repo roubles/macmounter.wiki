@@ -1,5 +1,6 @@
 # Basic Configurations
 [[basic example]]<br>
+[[testing mounts]]<br>
 [[wakeup server before mounting]]<br>
 [[unmount before mount]]<br>
 [[status notification commands]]<br>
