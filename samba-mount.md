@@ -7,9 +7,9 @@ MOUNT_CMD=/sbin/mount -t smbfs //roubles:whatmeworry@example.com/remotefolder /V
 In context this looks like:
 ```
 [example.com]
-MOUNT_TEST_CMD=cd /Volumes/example && /sbin/mount | grep -q example
+MOUNT_TEST_CMD=ls -l /Volumes/example && /sbin/mount | grep -q example
 PING_CMD=/sbin/ping -q -c3 -o example.com
-PRE_MOUNT_CMD=/bin/mkdir -p /Volumes/example
+PRE_MOUNT_CMD=/sbin/umount -f /Volumes/example && /bin/mkdir -p /Volumes/example
 MOUNT_CMD=/sbin/mount -t smbfs //roubles:whatmeworry@example.com/remotefolder /Volumes/example
 ```
 
