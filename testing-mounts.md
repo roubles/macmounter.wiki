@@ -7,7 +7,7 @@ Option 1 :You can look for the mount in the list of mounts the system thinks it 
 MOUNT_TEST_CMD=/sbin/mount | grep -q example
 ```
 
-OPtion 2: You can try to cd into the mount folder. Usually this is enough to identify if the mount is active. However, this sometimes can result in false positives.
+Option 2: You can try to cd into the mount folder. Usually this is enough to identify if the mount is active. However, this sometimes can result in false positives.
 ```
 MOUNT_TEST_CMD=cd /Volumes/example && /sbin/mount | grep -q example
 ```
