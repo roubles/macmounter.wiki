@@ -1,4 +1,4 @@
-Building on the examples in [[basic example]], [[wakeup server before mounting]], [[unmount before mount]] and [[status notification commands]] we will now discuss polling intervals.
+Building on the examples in [[basic example]], [[wakeup server before mounting]], [[testing mounts]], [[unmount before mount]] and [[status notification commands]] we will now discuss polling intervals.
 
 macmounter launches one thread per section in every config file. This thread will re-poll every RECHECK_INTERVAL_SECONDS by default. By default this is set to 300 seconds (5 minutes).
 
