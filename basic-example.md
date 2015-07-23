@@ -2,7 +2,7 @@ Before macmounter performs a mount, it is beneficial to quickly test if the remo
 
 In this example, we will mount a remote folder called 'remotefolder' from the remote server 'example.com' on to the local folder '/Volumes/example'.
 
-Notice, we specify a MOUNT_TEST_CMD. If the remote folder already exists, then macmounter will not re attempt the mount.
+Notice, we specify a MOUNT_TEST_CMD. If the remote folder already exists, then macmounter will not re attempt the mount. We use a very simple mount test command for this basic example, but it is important to note that this mount test command can result in false positives. For a more foolproof mount test command refer to [[testing mounts]].
 
 Next, notice, we specify a PING_CMD. This can be anything to test that we have accessibility to the remote server 'example.com'
 
