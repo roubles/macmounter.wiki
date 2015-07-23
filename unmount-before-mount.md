@@ -8,7 +8,20 @@ In this case, you can add an unmount to the PRE_MOUNT_CMD as follows:
 PRE_MOUNT_CMD=/sbin/umount -f /Volumes/example; /bin/mkdir -p /Volumes/example
 ```
 
-In context this looks like this:
+or
+
+```
+PRE_MOUNT_CMD=/sbin/umount -f /Volumes/example || /bin/mkdir -p /Volumes/example
+```
+
+Two things to note:
+1. The workflow engine does not care if PREMOUNT succeeds or not
+2. The force unmount **can** fail, particularly, if the drive was never mounted to begin with. This is why we need to still run any following commands. For instance, the following PRE_MOUNT_CMD would be incorrect because if the force unmount failed, we would not create the folder required for the mount:
+```
+PRE_MOUNT_CMD=/sbin/umount -f /Volumes/example && /bin/mkdir -p /Volumes/example # THIS IS WRONG
+```
+
+Finally, in context this looks like this:
 ```
 [example.com]
 MOUNT_TEST_CMD=ls -l /Volumes/example && /sbin/mount | grep -q example
