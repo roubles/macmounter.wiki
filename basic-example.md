@@ -6,7 +6,7 @@ Notice, we specify a MOUNT_TEST_CMD. If the remote folder already exists, then m
 
 Next, notice, we specify a PING_CMD. This can be anything to test that we have accessibility to the remote server 'example.com'
 
-Next, once we know we have accessibility to 'example.com' we can begin the mount. However, there may be some house keeping we need to do before we do the mount. This is where PRE_MOUNT_CMD comes in. In PRE_MOUNT_CMD in this example we create the local folder where we will mount 'example.com:/remotefolder'
+Next, once we know we have accessibility to 'example.com' we can begin the mount. However, there may be some house keeping we need to do before we do the mount. This is where PRE_MOUNT_CMD comes in. In PRE_MOUNT_CMD in this example we create the local folder where we will mount 'example.com:/remotefolder'. We use a very simple premount command for this basic example, but it is important to note that to account for the possibility that the mount is in a weird state we should force an unmount as part of the pre mount as described in [[unmount before mount]].
 
 Finally, we specify the command that actually does the mount.
 
