@@ -14,9 +14,9 @@ or
 PRE_MOUNT_CMD=/sbin/umount -f /Volumes/example || /bin/mkdir -p /Volumes/example
 ```
 
-Two things to note:
-1. The workflow engine does not care if PREMOUNT succeeds or not
-2. The force unmount **can** fail, particularly, if the drive was never mounted to begin with. This is why we need to still run any following commands. For instance, the following PRE_MOUNT_CMD would be incorrect because if the force unmount failed, we would not create the folder required for the mount:
+Things to note:
+* The workflow engine does not care if PREMOUNT succeeds or not, that is, it does not check the exit status, it just continues.
+* The force unmount **can** fail, particularly, if the drive was never mounted to begin with. This is why we need to still run any following commands. For instance, the following PRE_MOUNT_CMD would be incorrect because if the force unmount failed, we would not create the folder required for the mount:
 ```
 PRE_MOUNT_CMD=/sbin/umount -f /Volumes/example && /bin/mkdir -p /Volumes/example # THIS IS WRONG
 ```
