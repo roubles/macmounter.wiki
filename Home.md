@@ -21,6 +21,6 @@ macmounter supports a well defined mounting workflow and supported by a set of k
 [[Workflow]] <br>
 
 All the configuration keys are covered in the sample configs.<br>
-[[Sample configs]] <br>
+[[Example configs]] <br>
 
 All log files are in ~/Library/Application Support/macmounter/macmounter.log. These logs should send you in the right direction if you are troubleshooting why mounts are not sticking. 
