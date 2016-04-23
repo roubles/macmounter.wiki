@@ -7,6 +7,9 @@
 [[configure polling intervals]]<br>
 [[password management]]<br>
 
+#Miscellaneous
+[[default config section]]<br>
+
 # Protocol Configuration
 [[samba mount]]<br>
 [[sshfs mount]]<br>
